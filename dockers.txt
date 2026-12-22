@@ -1,0 +1,28 @@
+Docker networking,cpu,memory
+docker compose
+create python
+create 
+
+Dockerfile: Understand how Docker packages Python and your script.
+Image vs Container: Build an image and launch multiple containers from it.
+Networking: Connect two Python containers using Docker Bridge and veth.
+Volumes: Share files between the VM and containers.
+Environment variables: Pass configuration into containers.
+Troubleshooting: Check logs, processes, CPU, memory and networking.
+Docker Compose: Manage multiple containers together.
+
+
+The VM gets its own IP address from your router’s DHCP server (e.g., 192.168.1.x), on the same subnet as your host.
+It can reach the internet, the host, and other devices on your LAN.
+Other devices on the LAN can reach the VM directly.
+Good for: running servers in the VM that others need to access, testing network services,
+
+Is it internally hosted (GitHub Enterprise Server on your own network), or hosted on github.com (including GitHub Enterprise Cloud)?
+
+Since the SQR and COBOL programs contain production code, we would like to understand whether the repository is hosted on an internally managed GitHub Enterprise Server within your network or on GitHub Enterprise Cloud?
+
+From a security perspective, we would prefer an internally hosted GitHub environment with access restricted to authorized users, rather than exposing production source code to the public internet.
+
+
+Could you please confirm whether the repository is hosted on an internally managed GitHub Enterprise Server within your network or on GitHub Enterprise Cloud?
+
