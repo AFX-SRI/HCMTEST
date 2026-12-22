@@ -1,0 +1,56 @@
+Hi City Team,
+
+We have discussed the proposed hosting and security arrangement internally and are comfortable proceeding with the City's existing GitHub public cloud setup using private repositories.
+
+We have created GitHub accounts using our CherryRoad email addresses. Please invite the following GitHub accounts as collaborators to the repository.
+
+[GitHub Usernames and Email Addresses]
+
+Below is our proposed approach for the implementation.
+
+Branching and Approval Process:
+
+For the initial phase, we plan to focus on Production migrations with a defined approval process. We propose maintaining two branches:
+
+- prod – Default branch maintaining the Production code baseline.
+- staging – Used for uploading code changes intended for Production migration.
+
+All code changes will initially be uploaded to the staging branch and, upon Pull Request approval, merged into the prod branch.
+
+As part of the initial repository setup, a ruleset will need to be configured to protect the prod branch, restrict direct pushes, prevent force pushes and ensure that all changes are merged only through approved Pull Requests.
+
+
+Deployment Automation:
+
+Once the Production baseline is established and the branching and approval process is validated, we will proceed with the self-hosted runner implementation to automate code deployments to the PeopleSoft Production environment.
+
+We will also coordinate with our Network team to review the necessary firewall and connectivity requirements.
+
+Access Requirements
+
+Initially, we would require Write access to the repository. During the self-hosted runner implementation, we would require repository-level Admin access or assistance from your GitHub administrator to complete the necessary configuration.
+
+Once the Production migration process is established and stabilized, we can extend this approach to Non-Production environments.
+
+Please review the proposed approach and let us know your feedback so that we can proceed with the initial setup.
+
+Repository Setup
+
+We propose creating a private repository named peoplesoft-hcm-source to centrally maintain and version-control PeopleSoft SQR and COBOL source files.
+
+The repository will be organized based on the existing PeopleSoft application and customization home directories to ensure consistency with the target deployment paths.
+
+peoplesoft-hcm-prod/
+├── ps_app_home/
+│   ├── sqr/
+│   └── cbl/
+└── ps_cust_home/
+    ├── sqr/
+    └── cbl/
+
+
+
+Thanks,
+Sri Balaje
+
+The storage on the Production OpenSearch server has been resized. Please proceed with running the EP_AP_PAYMENTS job and confirm once initiated. We will monitor the job from our end.
